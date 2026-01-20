@@ -1,0 +1,30 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#app {
+    height: 100vh;
+    background-color: #3f0707;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    font-size: 40px;
+}
+
+button {
+    height: 50px;
+    width: 200px;
+    font-size: 25px;
+}
+
+input {
+    height: 50px;
+    width: 200px;
+    font-size: 25px;
+}
+
+img {
+    width: 500px;
+    height: auto;
+}
