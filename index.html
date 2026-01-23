@@ -20,6 +20,28 @@
             v-model="imageUrl"
             placeholder="https://image.jpg"
         >
+
+        <!-- Создать блок текста, который отображается при нажатии на кнопку -->
+         <h3>Скрытый текст</h3>
+        <p v-if="isOpen">Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum eveniet accusamus nobis atque, aliquam quidem minima. Aliquam ipsam sed repellendus corrupti officiis repellat voluptatum natus repudiandae, ut omnis doloremque rem voluptatibus expedita facilis non error adipisci incidunt commodi tempore consequatur eum? Natus dolor culpa quibusdam nihil nulla non voluptates quas!</p>
+        <button 
+            @click="isOpen = !isOpen"
+            v-if="!isOpen"
+            >Кликни, открой текст
+        </button>
+
+        <!-- Создать список дел с возможностью добавления новых пунктов. -->
+        <h3>Список дел</h3>
+        <input 
+            type="text"
+            v-model="newText"
+            placeholder="Напиши новый пункт"
+        >
+        <button @click="add">Добавить</button>
+        <ul>
+            <li v-for="text in list">{{text}}</li>
+        </ul>
+
     </div>
     <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
     <script src="scrypt.js"></script>
